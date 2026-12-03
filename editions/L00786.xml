@@ -1,6 +1,10 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="../meta/schnitzler-briefe-schematron.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 ../meta/schnitzler-briefe-schema.xsd" xml:id="L00786" xml:base="https://id.acdh.oeaw.ac.at/schnitzler/schnitzler-briefe/editions">
+<TEI xmlns="http://www.tei-c.org/ns/1.0"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://www.tei-c.org/ns/1.0 ../meta/schnitzler-briefe-schema.xsd"
+     xml:id="L00786"
+     xml:base="https://id.acdh.oeaw.ac.at/schnitzler/schnitzler-briefe/editions">
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -100,8 +104,7 @@
                                  </quote>«</desc>
                            </incident>
                            <incident type="archival" rend="bleistift">
-                              <desc>von unbekannter Hand nummeriert:
-                                    »<quote>108</quote>«</desc>
+                              <desc>von unbekannter Hand nummeriert: »<quote>108</quote>«</desc>
                            </incident>
                         </additions>
                      </physDesc>
@@ -135,20 +138,28 @@
             <correspAction type="sent">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date when="1898-03-23" n="01">[23. 3. 1898]</date>
-               <placeName ref="#pmb50">Wien</placeName>
+               <placeName ref="#pmb192623" evidence="conjecture">Salesianergasse 12</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date evidence="conjecture" notBefore="1898-03-23" notAfter="1898-03-25">[23. 3. 1898
                   – 27. 3. 1898?]</date>
-               <placeName ref="#pmb168934">Frankgasse 1</placeName>
+               <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
             </correspAction>
-            <correspContext><ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
+            <correspContext>
+               <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
                <ref subtype="previous_letter" type="withinCollection" target="L00785">Schnitzler an Beer-Hofmann, 22. 3. 1898</ref>
                <ref subtype="next_letter" type="withinCollection" target="L00787">Schnitzler an Brandes, 27. 3. 1898</ref>
-               <ref subtype="previous_letter" type="withinCorrespondence" source="correspondence_11740" target="L00782">Hofmannsthal an Schnitzler, [10. 3. 1898?]</ref>
-               <ref subtype="next_letter" type="withinCorrespondence" source="correspondence_11740" target="L00788">Hofmannsthal an Schnitzler, [Ende März 1898]</ref>
-            </correspContext></correspDesc>
+               <ref subtype="previous_letter"
+                    type="withinCorrespondence"
+                    source="correspondence_11740"
+                    target="L00782">Hofmannsthal an Schnitzler, [10. 3. 1898?]</ref>
+               <ref subtype="next_letter"
+                    type="withinCorrespondence"
+                    source="correspondence_11740"
+                    target="L00788">Hofmannsthal an Schnitzler, [Ende März 1898]</ref>
+            </correspContext>
+         </correspDesc>
       </profileDesc>
       <revisionDesc status="approved">
          <change who="GHS" when="2019-01-25">Angelegt</change>
@@ -156,6 +167,7 @@
          <change who="GHS" when="2019-04-27">Korrektur gelesen, facs aktualisiert</change>
          <change who="MAM" when="2019-07-11">Index check</change>
          <change who="GHS" when="2019-11-09">finalisiert</change>
+         <change who="MAM" when="2026-12-03">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -169,7 +181,7 @@
                <salute>
                   <pb facs="MS-SCHNITZLER-B-00043-B-00001-000-00243"/>lieber Arthur</salute>
             </opener>
-            <p>alſo <anchor type="commentary" xml:id="K_L00786-1"/>morgen<note type="commentary" corresp="K_L00786-1">Am <date>24. 3. 1898</date> war <rs ref="#pmb2121" type="person">Schnitzler</rs> in der <rs type="event" subtype="implied" ref="#pmb209007">Uraufführung</rs> von <rs ref="#pmb33724" type="work">Neigung</rs> von <rs ref="#pmb2416" type="person">J. J. David</rs> im <rs ref="#pmb14" type="place">Burgtheater</rs>.</note> nach der <rs ref="#pmb33724" type="work">Neigung</rs> im <rs ref="#pmb819" type="place">
+            <p>alſo <anchor type="commentary" xml:id="K_L00786-1"/>morgen<note type="commentary" corresp="K_L00786-1">Am <ref type="schnitzler-kultur" subtype="date-only" target="pmb209007"/> war <rs ref="#pmb2121" type="person">Schnitzler</rs> in der <rs type="event" subtype="implied" ref="#pmb209007">Uraufführung</rs> von <rs ref="#pmb33724" type="work">Neigung</rs> von <rs ref="#pmb2416" type="person">J. J. David</rs> im <rs ref="#pmb14" type="place">Burgtheater</rs>.</note> nach der <rs ref="#pmb33724" type="work">Neigung</rs> im <rs ref="#pmb819" type="place">
                   <hi rend="latintype">Pucher</hi>
                </rs>.</p>
             <p>
@@ -177,94 +189,202 @@
                   <hi rend="latintype">Clemens Franckenstein</hi>
                </rs>
                <space unit="chars" quantity="1"/>
-               <rs ref="#pmb498" type="place">
-                  <hi rend="latintype">I. Am Hof</hi> 13.</rs> Ich möcht erſt dann aufs Land fahren,
-               wenn ein biſſel grün und ein biſſel wirkliche Frühlingsluft iſt, ich find wenn <pb facs="MS-SCHNITZLER-B-00043-B-00001-000-00244"/>man es anders thut, hat man dann
-               Ungeduld und Ärger. Mit unſern Landpartien wars immer ſo.</p>
+               <rs ref="#pmb630728" type="place">
+                  <hi rend="latintype">I. Am Hof 13</hi>.</rs> Ich möcht erſt dann aufs Land
+               fahren, wenn ein biſſel grün und ein biſſel wirkliche Frühlingsluft iſt, ich find
+               wenn <pb facs="MS-SCHNITZLER-B-00043-B-00001-000-00244"/>man es anders thut, hat man
+               dann Ungeduld und Ärger. Mit unſern Landpartien wars immer ſo.</p>
             <closer>Herzlich Ihr<lb/>
                <signed>Hugo.</signed>
             </closer>
          </div>
       </body>
-      <back><listPerson><person xml:id="pmb11740"><persName>
-      <forename>Hugo von</forename>
-      <surname>Hofmannsthal</surname>
-  </persName><birth>
-    <date when="1874-02-01">1874-02-01</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1929-07-15">1929-07-15</date>
-      <settlement ref="pmb173">
-        <placeName type="pref">Rodaun</placeName>
-        <location><geo>48,132793312328 16,256152195922</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb2121"><persName><surname>Schnitzler</surname><forename>Arthur</forename></persName><birth><date when="1862-05-15">15. 5. 1862</date><settlement ref="pmb50"><placeName type="pref">Wien</placeName><location><geo>48,208333 16,373056</geo></location></settlement></birth><death><date when="1931-10-21">21. 10. 1931</date><settlement ref="pmb50"><placeName type="pref">Wien</placeName><location><geo>48,208333 16,373056</geo></location></settlement></death><sex value="male"/><occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation><occupation ref="pmb97">Mediziner/Medizinerin</occupation><idno type="gnd">https://d-nb.info/gnd/118609807/</idno></person><person xml:id="pmb3130"><persName>
-      <forename>Clemens von</forename>
-      <surname>Franckenstein</surname>
-  </persName><birth>
-    <date when="1875-07-14">1875-07-14</date>
-      <settlement ref="pmb54943">
-        <placeName type="pref">Wiesentheid</placeName>
-        <location><geo>49,79451 10,34509</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1942-08-19">1942-08-19</date>
-      <settlement ref="pmb54945">
-        <placeName type="pref">Hechendorf am Pilsensee</placeName>
-        <location><geo>48,03326 11,18663</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb2416" ana="comment"><persName>
-      <forename>Jakob Julius</forename>
-      <surname>David</surname>
-  </persName><birth>
-    <date when="1859-02-06">1859-02-06</date>
-      <settlement ref="pmb64475">
-        <placeName type="pref">Hranice</placeName>
-        <location><geo>49,56018 17,70413</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1906-11-20">1906-11-20</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </death></person></listPerson><listBibl><bibl xml:id="pmb33724"><title type="main">Neigung</title><author role="hat-geschaffen" ref="pmb2416">David, Jakob Julius</author></bibl></listBibl><listPlace><place xml:id="pmb498"><placeName>Am Hof</placeName><location type="coords">
-  <geo>48,211066123516 16,367766555855</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb51">I., Innere Stadt</placeName>
-  <geo>48,20769 16,37049</geo>
-</location></place><place xml:id="pmb819"><placeName>Café Pucher</placeName><location type="coords">
-  <geo>48,208786 16,36743</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb51">I., Innere Stadt</placeName>
-  <geo>48,20769 16,37049</geo>
-</location></place><place xml:id="pmb14" ana="comment"><placeName>Burgtheater</placeName><location type="coords">
-  <geo>48,210333 16,361139</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb51">I., Innere Stadt</placeName>
-  <geo>48,20769 16,37049</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb235695">Universitätsring</placeName>
-  <geo>48,2136 16,3614</geo>
-</location></place><place xml:id="pmb168934" ana="correspPlace"><placeName>Frankgasse 1</placeName><location type="coords">
-  <geo>48,21533 16,35736</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb59">IX., Alsergrund</placeName>
-  <geo>48,22387 16,35641</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb397">Frankgasse</placeName>
-  <geo>48,215516628628 16,356475515829</geo>
-</location></place><place xml:id="pmb50" ana="correspPlace"><placeName>Wien</placeName><placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName><placeName type="legacy-name-merge">Wien</placeName><placeName type="alternative-name">Bécs</placeName><placeName type="alternative-name">Land Wien</placeName><placeName type="alternative-name">Vídeň</placeName><placeName type="alternative-name">Wenia</placeName><placeName type="alternative-name">Beč</placeName><placeName type="ort_fruherer-name">Vindobona</placeName><placeName type="legacy-name-merge">Vindobona</placeName><placeName type="alternative-name">Vienna</placeName><placeName type="legacy-name-merge">Vienna</placeName><placeName type="alternative-name">Vienna</placeName><location type="coords">
-  <geo>48,208333 16,373056</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb41240">Österreich</placeName>
-  <geo>47,33333 13,33333</geo>
-</location></place></listPlace><listEvent><event xml:id="pmb209007" ana="comment"><eventName n="Theaterpremiere">Premiere von Neigung, 24.3.1898</eventName><listPlace>
-            <place><placeName role="veranstaltet in" ref="pmb14">Burgtheater</placeName><location>
-                    <geo>48,210333 16,361139</geo>
-                </location></place>
-        </listPlace></event></listEvent></back></text>
+      <back>
+         <listPerson>
+            <person xml:id="pmb11740">
+               <persName>
+                  <forename>Hugo von</forename>
+                  <surname>Hofmannsthal</surname>
+               </persName>
+               <birth>
+                  <date when="1874-02-01">1874-02-01</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1929-07-15">1929-07-15</date>
+                  <settlement ref="pmb173">
+                     <placeName type="pref">Rodaun</placeName>
+                     <location>
+                        <geo>48,132793312328 16,256152195922</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb2121">
+               <persName>
+                  <surname>Schnitzler</surname>
+                  <forename>Arthur</forename>
+               </persName>
+               <birth>
+                  <date when="1862-05-15">15. 5. 1862</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1931-10-21">21. 10. 1931</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb3130">
+               <persName>
+                  <forename>Clemens von</forename>
+                  <surname>Franckenstein</surname>
+               </persName>
+               <birth>
+                  <date when="1875-07-14">1875-07-14</date>
+                  <settlement ref="pmb54943">
+                     <placeName type="pref">Wiesentheid</placeName>
+                     <location>
+                        <geo>49,79451 10,34509</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1942-08-19">1942-08-19</date>
+                  <settlement ref="pmb54945">
+                     <placeName type="pref">Hechendorf am Pilsensee</placeName>
+                     <location>
+                        <geo>48,03326 11,18663</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb2416" ana="comment">
+               <persName>
+                  <forename>Jakob Julius</forename>
+                  <surname>David</surname>
+               </persName>
+               <birth>
+                  <date when="1859-02-06">1859-02-06</date>
+                  <settlement ref="pmb64475">
+                     <placeName type="pref">Hranice</placeName>
+                     <location>
+                        <geo>49,56018 17,70413</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1906-11-20">1906-11-20</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+         </listPerson>
+         <listBibl>
+            <bibl xml:id="pmb33724">
+               <title>Neigung</title>
+               <author ref="pmb2416" role="hat-geschaffen">David, Jakob Julius</author>
+            </bibl>
+         </listBibl>
+         <listPlace>
+            <place xml:id="pmb819">
+               <placeName>Café Pucher</placeName>
+               <location type="coords">
+                  <geo>48,208786 16,36743</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb51">I., Innere Stadt</placeName>
+                  <geo>48,20769 16,37049</geo>
+               </location>
+            </place>
+            <place xml:id="pmb630728">
+               <placeName>Am Hof 13</placeName>
+               <location type="coords">
+                  <geo>48,21128 16,368543</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb498">Am Hof</placeName>
+                  <geo>48,211066123516 16,367766555855</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb51">I., Innere Stadt</placeName>
+                  <geo>48,20769 16,37049</geo>
+               </location>
+            </place>
+            <place xml:id="pmb14" ana="comment">
+               <placeName>Burgtheater</placeName>
+               <location type="coords">
+                  <geo>48,210333 16,361139</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb51">I., Innere Stadt</placeName>
+                  <geo>48,20769 16,37049</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb235695">Universitätsring</placeName>
+                  <geo>48,2136 16,3614</geo>
+               </location>
+            </place>
+            <place xml:id="pmb192623" ana="correspPlace">
+               <placeName>Salesianergasse 12</placeName>
+               <location type="coords">
+                  <geo>48,198484 16,380905</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb76">Salesianergasse</placeName>
+                  <geo>48,199226239476 16,380633449365</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb53">III., Landstraße</placeName>
+                  <geo>48,19811 16,39482</geo>
+               </location>
+            </place>
+            <place xml:id="pmb168934" ana="correspPlace">
+               <placeName>Frankgasse 1</placeName>
+               <location type="coords">
+                  <geo>48,21533 16,35736</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb59">IX., Alsergrund</placeName>
+                  <geo>48,22387 16,35641</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb397">Frankgasse</placeName>
+                  <geo>48,215516628628 16,356475515829</geo>
+               </location>
+            </place>
+         </listPlace>
+         <listEvent>
+            <event xml:id="pmb209007" ana="comment">
+               <eventName n="Theaterpremiere">Premiere von Neigung, 24.3.1898</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb14">Burgtheater</placeName>
+                     <location>
+                        <geo>48,210333 16,361139</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
+      </back>
+   </text>
 </TEI>
