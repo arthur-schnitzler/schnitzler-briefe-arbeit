@@ -1,6 +1,10 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="../meta/schnitzler-briefe-schematron.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 ../meta/schnitzler-briefe-schema.xsd" xml:id="L00853" xml:base="https://id.acdh.oeaw.ac.at/schnitzler/schnitzler-briefe/editions">
+<TEI xmlns="http://www.tei-c.org/ns/1.0"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://www.tei-c.org/ns/1.0 ../meta/schnitzler-briefe-schema.xsd"
+     xml:id="L00853"
+     xml:base="https://id.acdh.oeaw.ac.at/schnitzler/schnitzler-briefe/editions">
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -83,7 +87,7 @@
                               <extent>
                                  <measure unit="blatt" quantity="1"/>
                                  <measure unit="seite" quantity="3"/>
-                                 <measure unit="zeichenanzahl" quantity="1103"/>
+                                 <measure unit="zeichenanzahl" quantity="1101"/>
                               </extent>
                            </supportDesc>
                         </objectDesc>
@@ -129,19 +133,27 @@
             <correspAction type="sent">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date when="1898-10-14" n="02">14. 10. 1898</date>
-               <placeName ref="#pmb168934">Frankgasse 1</placeName>
+               <placeName ref="#pmb168934" evidence="conjecture">Frankgasse 1</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date evidence="conjecture" notBefore="1898-10-15" notAfter="1898-10-19">[15. 10. 1898 – 19. 10. 1898?]</date>
-              <placeName ref="#pmb630774" evidence="conjecture">Gießhüblerstraße 2</placeName>
+               <placeName ref="#pmb630774" evidence="conjecture">Gießhüblerstraße 2</placeName>
             </correspAction>
-            <correspContext><ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
+            <correspContext>
+               <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
                <ref subtype="previous_letter" type="withinCollection" target="L00852">Schnitzler an Bahr, 14. 10. 1898</ref>
                <ref subtype="next_letter" type="withinCollection" target="L03033">Schnitzler an Salten, [14. 10. 1898?]</ref>
-               <ref subtype="previous_letter" type="withinCorrespondence" source="correspondence_11740" target="L00851">Hofmannsthal an Schnitzler, 12. 10. [1898]</ref>
-               <ref subtype="next_letter" type="withinCorrespondence" source="correspondence_11740" target="L00857">Hofmannsthal an Schnitzler, 15. 11. 1898</ref>
-            </correspContext></correspDesc>
+               <ref subtype="previous_letter"
+                    type="withinCorrespondence"
+                    source="correspondence_11740"
+                    target="L00851">Hofmannsthal an Schnitzler, 12. 10. [1898]</ref>
+               <ref subtype="next_letter"
+                    type="withinCorrespondence"
+                    source="correspondence_11740"
+                    target="L00857">Hofmannsthal an Schnitzler, 15. 11. 1898</ref>
+            </correspContext>
+         </correspDesc>
       </profileDesc>
       <revisionDesc status="approved">
          <change who="GHS" when="2019-02-27">Angelegt</change>
@@ -160,20 +172,21 @@
             <p>
                <pb facs="Hs-30885,78_001"/>
                <salute>mein lieber Hugo,</salute> es iſt jetzt ſo grau und kühl und feucht, und ich
-               bin ſo verſchnupft und habe eine ganz geſchwollene Naſe, dſs wohl an eine <rs ref="#pmb75" type="place">Hinterbrühl</rs>erreiſe kaum zu denken iſt, vielmehr
+              bin ſo verſchnupft und habe eine ganz geſchwollene Naſe, dſs wohl an eine <rs ref="#pmb630774" subtype="implied" type="place">Hinterbrühl</rs>erreiſe kaum zu denken iſt, vielmehr
                vermute ich Sie ko<c rendition="#gemination-m"/>en früher nach <rs ref="#pmb50" type="place">Wien</rs>. Viele Grüße hab ich Ihnen von <rs ref="#pmb10986" type="person">Brahm</rs>, <rs ref="#pmb11581" type="person">Harden</rs> und der
                   <rs ref="#pmb11195" type="person">Dumont</rs> zu bringen. Die Leute ſpüren doch
                ungefähr, wer Sie ſind. Man freut ſich auf Ihr Wiederko<c rendition="#gemination-m"/>en, auf Ihr neues <rs type="work" ref="#pmb32512" subtype="implied">Stück</rs>, <pb facs="Hs-30885,78_002"/>– mir ſcheint, im <date>Jänner</date>
                <space unit="chars" quantity="1"/>ſind einige Abende für Sie frei; (von den künftigen
                Monaten ganz zu geſchweigen.)</p>
-            <p>Über meinen <rs ref="#pmb168" type="place">Berl</rs>. Aufenthalt mündlich. Der Erfolg
+            <p>Über meinen <rs ref="#pmb168" type="place">Berl</rs>. Aufenthalt mündlich. Der <rs type="event" subtype="implied" ref="#pmb35382">Erfolg</rs>
                nach dem <rs type="work" ref="#pmb30219" subtype="implied">3. Akt</rs> war
                überraſchend ſtark. Während des <rs type="work" ref="#pmb30219" subtype="implied">Akts</rs> hatte ich die Empfindung, das <rs type="work" ref="#pmb30219" subtype="implied">Stück</rs> iſt hin. Da kamen die letzten paar Scenen, die
                wirkten unmittelbar und ſind ja wirklich aller Ehren wert. Aber aus welchen <pb facs="Hs-30885,78_002"/>Tiefen ſteigen ſie empor! –</p>
             <p>– Im übrigen wird ſich das <rs type="work" ref="#pmb30219" subtype="implied">Stück</rs> nicht lang halten; ſchon die 3. Vorſtellung war ſchwach beſucht.</p>
-            <p>– Von meinen 3 <rs type="work" ref="#pmb32562" subtype="implied">Einaktern</rs> hat
+            <p>– Von meinen  <rs type="work" ref="#pmb32562" subtype="implied">3 Einaktern</rs> hat
                dem <rs ref="#pmb10986" type="person">Br.</rs> der <rs type="work" ref="#pmb29843" subtype="implied">gefärbte Vogel</rs> (wie es ſcheint weitaus) am beſten gefallen.
-                  <add place="inline">Aufführung wahrſcheinlich <date>Februar</date> mit <rs ref="#pmb11851" type="person">Kainz</rs>.</add>
+              <add place="inline">
+                  <rs type="event" subtype="implied" ref="#pmb35482">Aufführung</rs> wahrſcheinlich <date>Februar</date> mit <rs ref="#pmb11851" type="person">Kainz</rs>.</add>
             </p>
             <p>Seien Sie herzlich gegrüßt und laſſen Sie uns bald zuſa<c rendition="#gemination-m"/>en ſein.</p>
             <closer>Ihr <signed>Arthur</signed>
@@ -184,110 +197,279 @@
             </postscript>
          </div>
       </body>
-      <back><listPerson><person xml:id="pmb10986"><persName>
-      <forename>Otto</forename>
-      <surname>Brahm</surname>
-  </persName><birth>
-    <date when="1856-02-05">1856-02-05</date>
-      <settlement ref="pmb506">
-        <placeName type="pref">Hamburg</placeName>
-        <location><geo>53,55055 9,993333</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1912-11-28">1912-11-28</date>
-      <settlement ref="pmb168">
-        <placeName type="pref">Berlin</placeName>
-        <location><geo>52,52437 13,41053</geo></location>
-      </settlement>
-      <settlement ref="pmb253956">
-        <placeName type="pref">Ungersche Klinik</placeName>
-        <location><geo>52,5037 13,3567</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb11195"><persName>
-      <forename>Louise</forename>
-      <surname>Dumont</surname>
-  </persName><birth>
-    <date when="1862-02-22">1862-02-22</date>
-      <settlement ref="pmb145">
-        <placeName type="pref">Köln</placeName>
-        <location><geo>50,93835 6,95427</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1932-05-16">1932-05-16</date>
-      <settlement ref="pmb863">
-        <placeName type="pref">Düsseldorf</placeName>
-        <location><geo>51,22172 6,77616</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb11581"><persName>
-      <forename>Maximilian</forename>
-      <surname>Harden</surname>
-  </persName><birth>
-    <date when="1861-10-20">1861-10-20</date>
-      <settlement ref="pmb168">
-        <placeName type="pref">Berlin</placeName>
-        <location><geo>52,52437 13,41053</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1927-10-30">1927-10-30</date>
-      <settlement ref="pmb61038">
-        <placeName type="pref">Montana</placeName>
-        <location><geo>46,31338 7,48839</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb11740"><persName>
-      <forename>Hugo von</forename>
-      <surname>Hofmannsthal</surname>
-  </persName><birth>
-    <date when="1874-02-01">1874-02-01</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1929-07-15">1929-07-15</date>
-      <settlement ref="pmb173">
-        <placeName type="pref">Rodaun</placeName>
-        <location><geo>48,132793312328 16,256152195922</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb11851"><persName>
-      <forename>Josef</forename>
-      <surname>Kainz</surname>
-  </persName><birth>
-    <date when="1858-01-02">1858-01-02</date>
-      <settlement ref="pmb43475">
-        <placeName type="pref">Mosonmagyaróvár</placeName>
-        <location><geo>47,86789 17,26994</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1910-09-20">1910-09-20</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb2121"><persName><surname>Schnitzler</surname><forename>Arthur</forename></persName><birth><date when="1862-05-15">15. 5. 1862</date><settlement ref="pmb50"><placeName type="pref">Wien</placeName><location><geo>48,208333 16,373056</geo></location></settlement></birth><death><date when="1931-10-21">21. 10. 1931</date><settlement ref="pmb50"><placeName type="pref">Wien</placeName><location><geo>48,208333 16,373056</geo></location></settlement></death><sex value="male"/><occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation><occupation ref="pmb97">Mediziner/Medizinerin</occupation><idno type="gnd">https://d-nb.info/gnd/118609807/</idno></person></listPerson><listBibl><bibl xml:id="pmb29843" ana="implied"><title type="main">Der grüne Kakadu. Groteske in einem Akt</title><title type="werk_bibliografische-angabe">Neue Deutsche Rundschau, Jg. 10, H. 3, März 1899, S. 282–308.</title><title type="legacy-name-merge">Der grüne Kakadu</title><title type="legacy-name-merge">Der grüne Kakadu</title><author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author></bibl><bibl xml:id="pmb30219" ana="implied"><title type="main">Das Vermächtnis. Schauspiel in drei Akten</title><author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author></bibl><bibl xml:id="pmb32512" ana="implied"><title type="main">Der Abenteurer und die Sängerin oder Die Geschenke des Lebens</title><title type="legacy-name-merge">Der Abenteurer und die Sängerin</title><author role="hat-geschaffen" ref="pmb11740">Hofmannsthal, Hugo von</author></bibl><bibl xml:id="pmb32562" ana="implied"><title type="main">Der grüne Kakadu – Paracelsus – Die Gefährtin. Drei Einakter</title><title type="werk_link">https://www.digital.wienbibliothek.at/wbrobv/content/titleinfo/1488075</title><author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author></bibl></listBibl><listPlace><place xml:id="pmb168"><placeName>Berlin</placeName><placeName type="alternative-name">Hauptstadt Berlin</placeName><placeName type="alternative-name">Barlīn</placeName><placeName type="alternative-name">Reichshauptstadt Berlin</placeName><placeName type="alternative-name">Berolino</placeName><placeName type="legacy-name-merge">B-n</placeName><location type="coords">
-  <geo>52,52437 13,41053</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb151">Deutschland</placeName>
-  <geo>51,5 10,5</geo>
-</location></place><place xml:id="pmb50"><placeName>Wien</placeName><placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName><placeName type="legacy-name-merge">Wien</placeName><placeName type="alternative-name">Bécs</placeName><placeName type="alternative-name">Land Wien</placeName><placeName type="alternative-name">Vídeň</placeName><placeName type="alternative-name">Wenia</placeName><placeName type="alternative-name">Beč</placeName><placeName type="ort_fruherer-name">Vindobona</placeName><placeName type="legacy-name-merge">Vindobona</placeName><placeName type="alternative-name">Vienna</placeName><placeName type="legacy-name-merge">Vienna</placeName><placeName type="alternative-name">Vienna</placeName><location type="coords">
-  <geo>48,208333 16,373056</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb41240">Österreich</placeName>
-  <geo>47,33333 13,33333</geo>
-</location></place><place xml:id="pmb75"><placeName>Hinterbrühl</placeName><placeName type="legacy-name-merge">Hinterbrühl</placeName><location type="coords">
-  <geo>48,08611 16,24809</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb41240">Österreich</placeName>
-  <geo>47,33333 13,33333</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb44413">Brühl</placeName>
-  <geo>48,08509 16,24801</geo>
-</location></place><place xml:id="pmb168934" ana="correspPlace"><placeName>Frankgasse 1</placeName><location type="coords">
-  <geo>48,21533 16,35736</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb59">IX., Alsergrund</placeName>
-  <geo>48,22387 16,35641</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb397">Frankgasse</placeName>
-  <geo>48,215516628628 16,356475515829</geo>
-</location></place></listPlace></back></text>
+      <back>
+         <listPerson>
+            <person xml:id="pmb2121">
+               <persName>
+                  <surname>Schnitzler</surname>
+                  <forename>Arthur</forename>
+               </persName>
+               <birth>
+                  <date when="1862-05-15">15. 5. 1862</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1931-10-21">21. 10. 1931</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb11740">
+               <persName>
+                  <forename>Hugo von</forename>
+                  <surname>Hofmannsthal</surname>
+               </persName>
+               <birth>
+                  <date when="1874-02-01">1874-02-01</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1929-07-15">1929-07-15</date>
+                  <settlement ref="pmb173">
+                     <placeName type="pref">Rodaun</placeName>
+                     <location>
+                        <geo>48,132793312328 16,256152195922</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb10986">
+               <persName>
+                  <forename>Otto</forename>
+                  <surname>Brahm</surname>
+               </persName>
+               <birth>
+                  <date when="1856-02-05">1856-02-05</date>
+                  <settlement ref="pmb506">
+                     <placeName type="pref">Hamburg</placeName>
+                     <location>
+                        <geo>53,55055 9,993333</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1912-11-28">1912-11-28</date>
+                  <settlement ref="pmb168">
+                     <placeName type="pref">Berlin</placeName>
+                     <location>
+                        <geo>52,52437 13,41053</geo>
+                     </location>
+                  </settlement>
+                  <settlement ref="pmb253956">
+                     <placeName type="pref">Ungersche Klinik</placeName>
+                     <location>
+                        <geo>52,5037 13,3567</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb11581">
+               <persName>
+                  <forename>Maximilian</forename>
+                  <surname>Harden</surname>
+               </persName>
+               <birth>
+                  <date when="1861-10-20">1861-10-20</date>
+                  <settlement ref="pmb168">
+                     <placeName type="pref">Berlin</placeName>
+                     <location>
+                        <geo>52,52437 13,41053</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1927-10-30">1927-10-30</date>
+                  <settlement ref="pmb61038">
+                     <placeName type="pref">Montana</placeName>
+                     <location>
+                        <geo>46,31338 7,48839</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb11195">
+               <persName>
+                  <forename>Louise</forename>
+                  <surname>Dumont</surname>
+               </persName>
+               <birth>
+                  <date when="1862-02-22">1862-02-22</date>
+                  <settlement ref="pmb145">
+                     <placeName type="pref">Köln</placeName>
+                     <location>
+                        <geo>50,93835 6,95427</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1932-05-16">1932-05-16</date>
+                  <settlement ref="pmb863">
+                     <placeName type="pref">Düsseldorf</placeName>
+                     <location>
+                        <geo>51,22172 6,77616</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb11851">
+               <persName>
+                  <forename>Josef</forename>
+                  <surname>Kainz</surname>
+               </persName>
+               <birth>
+                  <date when="1858-01-02">1858-01-02</date>
+                  <settlement ref="pmb43475">
+                     <placeName type="pref">Mosonmagyaróvár</placeName>
+                     <location>
+                        <geo>47,86789 17,26994</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1910-09-20">1910-09-20</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+         </listPerson>
+         <listBibl>
+            <bibl xml:id="pmb32512" ana="implied">
+               <title>Der Abenteurer und die Sängerin oder Die Geschenke des Lebens</title>
+               <title type="legacy-name-merge">Der Abenteurer und die Sängerin</title>
+               <author ref="pmb11740" role="hat-geschaffen">Hofmannsthal, Hugo von</author>
+            </bibl>
+            <bibl xml:id="pmb30219" ana="implied">
+               <title>Das Vermächtnis. Schauspiel in drei Akten</title>
+               <author ref="pmb2121" role="hat-geschaffen">Schnitzler, Arthur</author>
+            </bibl>
+            <bibl xml:id="pmb32562" ana="implied">
+               <title>Der grüne Kakadu – Paracelsus – Die Gefährtin. Drei Einakter</title>
+               <title type="werk_link">https://www.digital.wienbibliothek.at/wbrobv/content/titleinfo/1488075</title>
+               <author ref="pmb2121" role="hat-geschaffen">Schnitzler, Arthur</author>
+            </bibl>
+            <bibl xml:id="pmb29843" ana="implied">
+               <title>Der grüne Kakadu. Groteske in einem Akt</title>
+               <title type="werk_bibliografische-angabe">Neue Deutsche Rundschau, Jg. 10, H. 3, März 1899, S. 282–308.</title>
+               <title type="legacy-name-merge">Der grüne Kakadu</title>
+               <title type="legacy-name-merge">Der grüne Kakadu</title>
+               <author ref="pmb2121" role="hat-geschaffen">Schnitzler, Arthur</author>
+            </bibl>
+         </listBibl>
+         <listPlace>
+            <place xml:id="pmb50">
+               <placeName>Wien</placeName>
+               <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName>
+               <placeName type="alternative-name">Bécs</placeName>
+               <placeName type="alternative-name">Land Wien</placeName>
+               <placeName type="alternative-name">Vídeň</placeName>
+               <placeName type="alternative-name">Wenia</placeName>
+               <placeName type="alternative-name">Beč</placeName>
+               <placeName type="ort_fruherer-name">Vindobona</placeName>
+               <placeName type="alternative-name">Vienna</placeName>
+               <location type="coords">
+                  <geo>48,208333 16,373056</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb41240">Österreich</placeName>
+                  <geo>47,33333 13,33333</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb235218">Windmühlhöhe</placeName>
+                  <geo>48,24077 16,32092</geo>
+               </location>
+            </place>
+            <place xml:id="pmb168">
+               <placeName>Berlin</placeName>
+               <placeName type="alternative-name">Hauptstadt Berlin</placeName>
+               <placeName type="alternative-name">Barlīn</placeName>
+               <placeName type="alternative-name">Reichshauptstadt Berlin</placeName>
+               <placeName type="alternative-name">Berolino</placeName>
+               <placeName type="legacy-name-merge">B-n</placeName>
+               <location type="coords">
+                  <geo>52,52437 13,41053</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb151">Deutschland</placeName>
+                  <geo>51,5 10,5</geo>
+               </location>
+            </place>
+            <place xml:id="pmb630774" ana="implied">
+               <placeName>Gießhüblerstraße 2</placeName>
+               <location type="coords">
+                  <geo>48,088757 16,254286</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb34104">Gießhüblerstraße</placeName>
+                  <geo>48,091236 16,250761</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb75">Hinterbrühl</placeName>
+                  <geo>48,08611 16,24809</geo>
+               </location>
+            </place>
+            <place xml:id="pmb168934" ana="correspPlace">
+               <placeName>Frankgasse 1</placeName>
+               <location type="coords">
+                  <geo>48,21533 16,35736</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb59">IX., Alsergrund</placeName>
+                  <geo>48,22387 16,35641</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb397">Frankgasse</placeName>
+                  <geo>48,215516628628 16,356475515829</geo>
+               </location>
+            </place>
+         </listPlace>
+         <listEvent>
+            <event xml:id="pmb35382" ana="implied">
+               <eventName n="Theateruraufführung">Uraufführung von Das Vermächtnis, 8.10.1898</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb3">Deutsches Theater Berlin</placeName>
+                     <location>
+                        <geo>52,524444 13,382222</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+            <event xml:id="pmb35482" ana="implied">
+               <eventName n="Theaterpremiere">Premiere von Der grüne Kakadu – Paracelsus – Die Gefährtin. Drei Einakter, 29.4.1899</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb3">Deutsches Theater Berlin</placeName>
+                     <location>
+                        <geo>52,524444 13,382222</geo>
+                     </location>
+                  </place>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb168">Berlin</placeName>
+                     <location>
+                        <geo>52,52437 13,41053</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
+      </back>
+   </text>
 </TEI>

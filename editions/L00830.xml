@@ -1,6 +1,10 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="../meta/schnitzler-briefe-schematron.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 ../meta/schnitzler-briefe-schema.xsd" xml:id="L00830" xml:base="https://id.acdh.oeaw.ac.at/schnitzler/schnitzler-briefe/editions">
+<TEI xmlns="http://www.tei-c.org/ns/1.0"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:schemaLocation="http://www.tei-c.org/ns/1.0 ../meta/schnitzler-briefe-schema.xsd"
+     xml:id="L00830"
+     xml:base="https://id.acdh.oeaw.ac.at/schnitzler/schnitzler-briefe/editions">
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -121,26 +125,35 @@
             <correspAction type="sent">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date when="1898-08-05" n="01">5. 8. 1898</date>
-               <placeName ref="#pmb39752">Tegernsee</placeName>
+               <placeName ref="#pmb34048" evidence="conjecture">Hotel Post [Tegernsee]</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date evidence="conjecture" notBefore="1898-08-06" notAfter="1898-08-10">[6. 8. 1898
                   – 10. 8. 1898?]</date>
-              <placeName ref="#pmb630774" evidence="conjecture">Gießhüblerstraße 2</placeName>
+               <placeName ref="#pmb630774" evidence="conjecture">Gießhüblerstraße 2</placeName>
             </correspAction>
-            <correspContext><ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
+            <correspContext>
+               <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
                <ref subtype="previous_letter" type="withinCollection" target="L04432">Schnitzler an Schwarzkopf, 4. 8. 1898</ref>
                <ref subtype="next_letter" type="withinCollection" target="L02855">Goldmann an Schnitzler, 5. 8. 1898</ref>
-               <ref subtype="previous_letter" type="withinCorrespondence" source="correspondence_11740" target="L00829">Hofmannsthal an Schnitzler, 3. 8. [1898]</ref>
-               <ref subtype="next_letter" type="withinCorrespondence" source="correspondence_11740" target="L00831">Hofmannsthal an Schnitzler, 6. 8. [1898]</ref>
-            </correspContext></correspDesc>
+               <ref subtype="previous_letter"
+                    type="withinCorrespondence"
+                    source="correspondence_11740"
+                    target="L00829">Hofmannsthal an Schnitzler, 3. 8. [1898]</ref>
+               <ref subtype="next_letter"
+                    type="withinCorrespondence"
+                    source="correspondence_11740"
+                    target="L00831">Hofmannsthal an Schnitzler, 6. 8. [1898]</ref>
+            </correspContext>
+         </correspDesc>
       </profileDesc>
       <revisionDesc status="approved">
          <change who="GHS" when="2019-02-27">Angelegt</change>
          <change who="MAM" when="2019-07-11">Index check</change>
          <change who="GHS" when="2019-11-22">finalisiert</change>
          <change who="MAM" when="2020-06-10">Durchsicht</change>
+         <change who="MAM" when="2026-12-06">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -208,123 +221,295 @@
                   <rs ref="#pmb10863" type="person">Richard</rs> hat <rs ref="#pmb12740" type="person">Schwarzk.</rs> u mir in <rs ref="#pmb30" type="place">Salzburg</rs>
                   <space unit="chars" quantity="1"/>ſein <rs type="work" ref="#pmb31535" subtype="implied">3. Capitel</rs>
                   <space unit="chars" quantity="1"/>
-                  <anchor type="commentary" xml:id="K_L00830-1"/>vorgeleſen<note type="commentary" corresp="K_L00830-1">
-                     <ref target="1898-07-28" type="schnitzler-tagebuch" subtype="See"/>.
+                  <anchor type="commentary" xml:id="K_L00830-1"/>
+                  <rs type="event" subtype="implied" ref="#pmb630791">vorgeleſen</rs>
+                  <note type="commentary" corresp="K_L00830-1">
+                     <ref target="pmb630791" type="schnitzler-kultur" subtype="Cf"/>.
                   </note>. Es iſt außerordentlich.<note type="textConst" corresp="T_L00830-2">am
                      unteren Blattrand auf dem Kopf</note>
                </p>
             </postscript>
          </div>
       </body>
-      <back><listPerson><person xml:id="pmb10863"><persName>
-      <forename>Richard</forename>
-      <surname>Beer-Hofmann</surname>
-  </persName><birth>
-    <date when="1866-07-11">1866-07-11</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1945-09-26">1945-09-26</date>
-      <settlement ref="pmb44053">
-        <placeName type="pref">New York City</placeName>
-        <location><geo>40,71427 -74,00597</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb11740"><persName>
-      <forename>Hugo von</forename>
-      <surname>Hofmannsthal</surname>
-  </persName><birth>
-    <date when="1874-02-01">1874-02-01</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1929-07-15">1929-07-15</date>
-      <settlement ref="pmb173">
-        <placeName type="pref">Rodaun</placeName>
-        <location><geo>48,132793312328 16,256152195922</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb12740"><persName>
-      <forename>Gustav</forename>
-      <surname>Schwarzkopf</surname>
-  </persName><birth>
-    <date when="1853-11-07">1853-11-07</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1939-11-13">1939-11-13</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb2121"><persName><surname>Schnitzler</surname><forename>Arthur</forename></persName><birth><date when="1862-05-15">15. 5. 1862</date><settlement ref="pmb50"><placeName type="pref">Wien</placeName><location><geo>48,208333 16,373056</geo></location></settlement></birth><death><date when="1931-10-21">21. 10. 1931</date><settlement ref="pmb50"><placeName type="pref">Wien</placeName><location><geo>48,208333 16,373056</geo></location></settlement></death><sex value="male"/><occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation><occupation ref="pmb97">Mediziner/Medizinerin</occupation><idno type="gnd">https://d-nb.info/gnd/118609807/</idno></person></listPerson><listBibl><bibl xml:id="pmb31535" ana="implied"><title type="main">Der Tod Georgs</title><title type="alternative-name">Der Götterliebling</title><title type="werk_link">https://archive.org/details/dertodgeorgs00beergoog</title><author role="hat-geschaffen" ref="pmb10863">Beer-Hofmann, Richard</author></bibl></listBibl><listPlace><place xml:id="pmb30"><placeName>Salzburg</placeName><placeName type="alternative-name">Iuvavum</placeName><placeName type="legacy-name-merge">Salzburg</placeName><placeName type="alternative-name">Salzburg</placeName><placeName type="legacy-name-merge">Salzburg Stadt</placeName><placeName type="legacy-name-merge">Salzburg</placeName><placeName type="legacy-name-merge">Salzburg?</placeName><placeName type="legacy-name-merge">Salzburg</placeName><location type="coords">
-  <geo>47,80067 13,04532</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb697">Salzburg [Land]</placeName>
-  <geo>47,41667 13,25</geo>
-</location></place><place xml:id="pmb36477"><placeName>Biel</placeName><placeName type="alternative-name">Ville de Bienne</placeName><placeName type="legacy-name-merge">Biel</placeName><placeName type="alternative-name">Biel/Bienne</placeName><placeName type="legacy-name">Biel</placeName><location type="coords">
-  <geo>47,13713 7,24608</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb43435">Schweiz</placeName>
-  <geo>47,00016 8,01427</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb294758">Romandie</placeName>
-  <geo>46,2 6,15</geo>
-</location></place><place xml:id="pmb39752"><placeName>Tegernsee</placeName><placeName type="legacy-name">Tegernsee</placeName><location type="coords">
-  <geo>47,7123 11,7582</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb151">Deutschland</placeName>
-  <geo>51,5 10,5</geo>
-</location></place><place xml:id="pmb40306"><placeName>Italien</placeName><placeName type="alternative-name">Italian Republic</placeName><placeName type="alternative-name">Republic of Italy</placeName><placeName type="legacy-name-merge">Italien</placeName><placeName type="legacy-name-merge">Italy</placeName><location type="coords">
-  <geo>42,83333 12,83333</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb468">Europa</placeName>
-  <geo>48,69096 9,14062</geo>
-</location></place><place xml:id="pmb45258"><placeName>München</placeName><placeName type="alternative-name">München</placeName><placeName type="legacy-name-merge">München?</placeName><placeName type="legacy-name-merge">München</placeName><placeName type="legacy-name-merge">Munich</placeName><placeName type="alternative-name">Monacho</placeName><placeName type="alternative-name">Munich</placeName><placeName type="legacy-name">München</placeName><placeName type="legacy-name-merge">München?</placeName><placeName type="legacy-name-merge">München</placeName><location type="coords">
-  <geo>48,13743 11,57549</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb314">Bayern</placeName>
-  <geo>49,0 11,5</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb151">Deutschland</placeName>
-  <geo>51,5 10,5</geo>
-</location></place><place xml:id="pmb50"><placeName>Wien</placeName><placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName><placeName type="legacy-name-merge">Wien</placeName><placeName type="alternative-name">Bécs</placeName><placeName type="alternative-name">Land Wien</placeName><placeName type="alternative-name">Vídeň</placeName><placeName type="alternative-name">Wenia</placeName><placeName type="alternative-name">Beč</placeName><placeName type="ort_fruherer-name">Vindobona</placeName><placeName type="legacy-name-merge">Vindobona</placeName><placeName type="alternative-name">Vienna</placeName><placeName type="legacy-name-merge">Vienna</placeName><placeName type="alternative-name">Vienna</placeName><location type="coords">
-  <geo>48,208333 16,373056</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb41240">Österreich</placeName>
-  <geo>47,33333 13,33333</geo>
-</location></place><place xml:id="pmb512"><placeName>Genfer See</placeName><location type="coords">
-  <geo>46,43774 6,46906</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb43435">Schweiz</placeName>
-  <geo>47,00016 8,01427</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb166">Frankreich</placeName>
-  <geo>46,0 2,0</geo>
-</location></place><place xml:id="pmb854"><placeName>Basel</placeName><placeName type="alternative-name">Basel</placeName><placeName type="legacy-name-merge">Basel</placeName><placeName type="legacy-name-merge">Basel</placeName><location type="coords">
-  <geo>47,55839 7,57327</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb40248">Basel-Stadt</placeName>
-  <geo>47,56658 7,60199</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb43435">Schweiz</placeName>
-  <geo>47,00016 8,01427</geo>
-</location></place><place xml:id="pmb867"><placeName>Innsbruck</placeName><placeName type="alternative-name">Oeniponte</placeName><placeName type="legacy-name-merge">Innsbruck</placeName><placeName type="alternative-name">Stadt Innsbruck</placeName><placeName type="legacy-name-merge">bei Innsbruck</placeName><placeName type="alternative-name">Innsbruck</placeName><placeName type="legacy-name-merge">Innsbruck?</placeName><location type="coords">
-  <geo>47,272569 11,389534</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb41240">Österreich</placeName>
-  <geo>47,33333 13,33333</geo>
-</location></place><place xml:id="pmb75" ana="correspPlace"><placeName>Hinterbrühl</placeName><placeName type="legacy-name-merge">Hinterbrühl</placeName><location type="coords">
-  <geo>48,08611 16,24809</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb41240">Österreich</placeName>
-  <geo>47,33333 13,33333</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb44413">Brühl</placeName>
-  <geo>48,08509 16,24801</geo>
-</location></place></listPlace></back></text>
+      <back>
+         <listPerson>
+            <person xml:id="pmb2121">
+               <persName>
+                  <surname>Schnitzler</surname>
+                  <forename>Arthur</forename>
+               </persName>
+               <birth>
+                  <date when="1862-05-15">15. 5. 1862</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1931-10-21">21. 10. 1931</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb11740">
+               <persName>
+                  <forename>Hugo von</forename>
+                  <surname>Hofmannsthal</surname>
+               </persName>
+               <birth>
+                  <date when="1874-02-01">1874-02-01</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1929-07-15">1929-07-15</date>
+                  <settlement ref="pmb173">
+                     <placeName type="pref">Rodaun</placeName>
+                     <location>
+                        <geo>48,132793312328 16,256152195922</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb10863">
+               <persName>
+                  <forename>Richard</forename>
+                  <surname>Beer-Hofmann</surname>
+               </persName>
+               <birth>
+                  <date when="1866-07-11">1866-07-11</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1945-09-26">1945-09-26</date>
+                  <settlement ref="pmb44053">
+                     <placeName type="pref">New York City</placeName>
+                     <location>
+                        <geo>40,71427 -74,00597</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb12740">
+               <persName>
+                  <forename>Gustav</forename>
+                  <surname>Schwarzkopf</surname>
+               </persName>
+               <birth>
+                  <date when="1853-11-07">1853-11-07</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1939-11-13">1939-11-13</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+         </listPerson>
+         <listBibl>
+            <bibl xml:id="pmb31535" ana="implied">
+               <title>Der Tod Georgs</title>
+               <title type="alternative-name">Der Götterliebling</title>
+               <title type="werk_link">https://archive.org/details/dertodgeorgs00beergoog</title>
+               <author ref="pmb10863" role="hat-geschaffen">Beer-Hofmann, Richard</author>
+            </bibl>
+         </listBibl>
+         <listPlace>
+            <place xml:id="pmb39752">
+               <placeName>Tegernsee</placeName>
+               <location type="coords">
+                  <geo>47,7123 11,7582</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb151">Deutschland</placeName>
+                  <geo>51,5 10,5</geo>
+               </location>
+            </place>
+            <place xml:id="pmb854">
+               <placeName>Basel</placeName>
+               <location type="coords">
+                  <geo>47,55839 7,57327</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb40248">Basel-Stadt</placeName>
+                  <geo>47,56658 7,60199</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb43435">Schweiz</placeName>
+                  <geo>47,00016 8,01427</geo>
+               </location>
+            </place>
+            <place xml:id="pmb36477">
+               <placeName>Biel</placeName>
+               <placeName type="alternative-name">Ville de Bienne</placeName>
+               <placeName type="alternative-name">Biel/Bienne</placeName>
+               <location type="coords">
+                  <geo>47,13713 7,24608</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb43435">Schweiz</placeName>
+                  <geo>47,00016 8,01427</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb294758">Romandie</placeName>
+                  <geo>46,2 6,15</geo>
+               </location>
+            </place>
+            <place xml:id="pmb512">
+               <placeName>Genfer See</placeName>
+               <location type="coords">
+                  <geo>46,43774 6,46906</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb43435">Schweiz</placeName>
+                  <geo>47,00016 8,01427</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb166">Frankreich</placeName>
+                  <geo>46,0 2,0</geo>
+               </location>
+            </place>
+            <place xml:id="pmb40306">
+               <placeName>Italien</placeName>
+               <placeName type="alternative-name">Italian Republic</placeName>
+               <placeName type="alternative-name">Republic of Italy</placeName>
+               <placeName type="legacy-name-merge">Italy</placeName>
+               <location type="coords">
+                  <geo>42,83333 12,83333</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb468">Europa</placeName>
+                  <geo>48,69096 9,14062</geo>
+               </location>
+            </place>
+            <place xml:id="pmb45258">
+               <placeName>München</placeName>
+               <placeName type="legacy-name-merge">München?</placeName>
+               <placeName type="legacy-name-merge">Munich</placeName>
+               <placeName type="alternative-name">Monacho</placeName>
+               <location type="coords">
+                  <geo>48,13743 11,57549</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb314">Bayern</placeName>
+                  <geo>49,0 11,5</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb151">Deutschland</placeName>
+                  <geo>51,5 10,5</geo>
+               </location>
+            </place>
+            <place xml:id="pmb867">
+               <placeName>Innsbruck</placeName>
+               <placeName type="alternative-name">Oeniponte</placeName>
+               <placeName type="alternative-name">Stadt Innsbruck</placeName>
+               <placeName type="legacy-name-merge">bei Innsbruck</placeName>
+               <placeName type="legacy-name-merge">Innsbruck?</placeName>
+               <location type="coords">
+                  <geo>47,272569 11,389534</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb41240">Österreich</placeName>
+                  <geo>47,33333 13,33333</geo>
+               </location>
+            </place>
+            <place xml:id="pmb50">
+               <placeName>Wien</placeName>
+               <placeName type="ort_fruherer-name">K.K. Reichshaupt- und Residenzstadt Wien</placeName>
+               <placeName type="alternative-name">Bécs</placeName>
+               <placeName type="alternative-name">Land Wien</placeName>
+               <placeName type="alternative-name">Vídeň</placeName>
+               <placeName type="alternative-name">Wenia</placeName>
+               <placeName type="alternative-name">Beč</placeName>
+               <placeName type="ort_fruherer-name">Vindobona</placeName>
+               <placeName type="alternative-name">Vienna</placeName>
+               <location type="coords">
+                  <geo>48,208333 16,373056</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb41240">Österreich</placeName>
+                  <geo>47,33333 13,33333</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb235218">Windmühlhöhe</placeName>
+                  <geo>48,24077 16,32092</geo>
+               </location>
+            </place>
+            <place xml:id="pmb30">
+               <placeName>Salzburg</placeName>
+               <placeName type="alternative-name">Iuvavum</placeName>
+               <placeName type="legacy-name-merge">Salzburg Stadt</placeName>
+               <placeName type="legacy-name-merge">Salzburg?</placeName>
+               <location type="coords">
+                  <geo>47,80067 13,04532</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb697">Salzburg [Land]</placeName>
+                  <geo>47,41667 13,25</geo>
+               </location>
+            </place>
+            <place xml:id="pmb34048" ana="correspPlace">
+               <placeName>Hotel Post [Tegernsee]</placeName>
+               <location type="coords">
+                  <geo>47,70896 11,75367</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb39752">Tegernsee</placeName>
+                  <geo>47,7123 11,7582</geo>
+               </location>
+            </place>
+            <place xml:id="pmb630774" ana="correspPlace">
+               <placeName>Gießhüblerstraße 2</placeName>
+               <location type="coords">
+                  <geo>48,088757 16,254286</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb34104">Gießhüblerstraße</placeName>
+                  <geo>48,091236 16,250761</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb75">Hinterbrühl</placeName>
+                  <geo>48,08611 16,24809</geo>
+               </location>
+            </place>
+         </listPlace>
+         <listEvent>
+            <event xml:id="pmb630791" ana="implied">
+               <eventName n="Private Lesung">Private Lesung von Der Tod Georgs [3. Kapitel], 28.7.1898</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb30">Salzburg</placeName>
+                     <location>
+                        <geo>47,80067 13,04532</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
+      </back>
+   </text>
 </TEI>
