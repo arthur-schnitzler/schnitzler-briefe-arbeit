@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sch:schema xmlns:sch="http://purl.oclc.org/dsdl/schematron" queryBinding="xslt2">
     <sch:ns uri="http://www.tei-c.org/ns/1.0" prefix="tei"/>
+    <sch:ns uri="http://www.w3.org/2001/XMLSchema" prefix="xs"/>
     <sch:pattern id="TEI-rule">
         <sch:rule context="tei:TEI">
             <sch:assert test="@xml:id[matches(., 'L\d{5}')]"> @xml:id muss dem Muster 'L00000'
@@ -575,6 +576,22 @@
         </sch:rule>
     </sch:pattern>
     <sch:pattern>
+        <!-- rs[@type='letter'] verweist auf Briefe der Edition: @ref="#L01234" (auch mehrere,
+             durch Leerzeichen getrennt). Jeder Wert muss als Datei im Ordner editions existieren.
+             Aufgelöst wird gegen base-uri(/) des Dokumentknotens (nicht des TEI-Elements, dessen
+             xml:base auf id.acdh.oeaw.ac.at zeigt). -->
+        <sch:rule context="tei:rs[@type = 'letter']">
+            <sch:assert test="matches(@ref, '^#L\d{5}( #L\d{5})*$')"> Bei rs[@type='letter'] darf
+                das Attribut @ref nur Briefsignaturen der Form "#L" gefolgt von fünf Ziffern
+                enthalten, z. B. "#L01234". Mehrere Werte müssen durch genau ein Leerzeichen
+                getrennt sein, z. B. "#L01234 #L05678". </sch:assert>
+            <sch:let name="dok" value="base-uri(/)"/>
+            <sch:let name="fehlend"
+                value="for $t in tokenize(normalize-space(@ref), ' ')[matches(., '^#L\d{5}$')] return substring($t, 2)[not(doc-available(resolve-uri(concat(., '.xml'), $dok)))]"/>
+            <sch:assert test="empty($fehlend)"> Zu folgenden Werten in @ref gibt es keine Datei
+                im Ordner editions: <sch:value-of select="string-join($fehlend, ', ')"/>
+            </sch:assert>
+        </sch:rule>
         <sch:rule context="tei:rs">
             <sch:assert test="matches(@ref, '^#pmb\d+( #pmb\d+)*$')"> Das Attribut @ref darf nur
                 Werte enthalten, die mit "#pmb" gefolgt von einer Ziffernfolge beginnen. Mehrere
