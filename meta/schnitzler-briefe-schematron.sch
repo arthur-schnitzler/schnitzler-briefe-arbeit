@@ -575,6 +575,22 @@
         </sch:rule>
     </sch:pattern>
     <sch:pattern>
+        <!-- rs[@type='letter'] verweist auf Briefe der Edition: @ref="L01234" (auch mehrere,
+             durch Leerzeichen getrennt). Jeder Wert muss als Datei im Ordner editions existieren.
+             Aufgelöst wird gegen base-uri(/) des Dokumentknotens (nicht des TEI-Elements, dessen
+             xml:base auf id.acdh.oeaw.ac.at zeigt). -->
+        <sch:rule context="tei:rs[@type = 'letter']">
+            <sch:assert test="matches(@ref, '^L\d{5}( L\d{5})*$')"> Bei rs[@type='letter'] darf
+                das Attribut @ref nur Briefsignaturen der Form "L" gefolgt von fünf Ziffern
+                enthalten, z. B. "L01234". Mehrere Werte müssen durch genau ein Leerzeichen
+                getrennt sein, z. B. "L01234 L05678". </sch:assert>
+            <sch:let name="dok" value="base-uri(/)"/>
+            <sch:let name="fehlend"
+                value="tokenize(normalize-space(@ref), ' ')[matches(., '^L\d{5}$')][not(doc-available(resolve-uri(concat(., '.xml'), $dok)))]"/>
+            <sch:assert test="empty($fehlend)"> Zu folgenden Werten in @ref gibt es keine Datei
+                im Ordner editions: <sch:value-of select="string-join($fehlend, ', ')"/>
+            </sch:assert>
+        </sch:rule>
         <sch:rule context="tei:rs">
             <sch:assert test="matches(@ref, '^#pmb\d+( #pmb\d+)*$')"> Das Attribut @ref darf nur
                 Werte enthalten, die mit "#pmb" gefolgt von einer Ziffernfolge beginnen. Mehrere
