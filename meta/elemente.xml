@@ -412,9 +412,16 @@
                     </div>
                     <div type="level3">
                         <head xml:id="rs">rs</head>
-                        <p>Verweist auf Entitäten von den Typen »person«, »work«, »place« und »org«
+                        <p>Verweist auf Entitäten von den Typen »person«, »work«, »place«, »event« und »org«
                             (Organisation/Institution). Diese können geschachtelt sein und im
-                            Attribut <code>@ref</code> mehrere Werte enthalten (siehe oben). </p>
+                            Attribut <code>@ref</code> mehrere Werte enthalten (siehe oben). Zusätzlich können
+                        auf diese Weise noch Bezugnahmen auf andere edierte Korrespondenzstücke vermerkt werden, wofür
+                        der Typ »letter« vorgesehen ist. Unterschieden wird, ob ein Korrespondenzstück direkt genannt wird
+                        (»dein gestriger Brief«) oder ob unmittelbar auf dessen Inhalt geantwortet wird (»du schreibst…«, <code>@subtype='implied'</code>). In
+                        Fällen, in denen eine Stelle von der Lektüre eines anderen Briefes 
+                  
+                        aufgenommen wird 
+                        </p>
                         <p>Als einzige Unterklassifizierung (<code>@subtype</code>) ist »implied«
                             vorgesehen. Diese ist immer dann vorzufinden, wenn nur der inhaltliche
                             Zusammenhang klärt, wer oder was gemeint ist, beispielweise »Mama« oder
@@ -434,9 +441,7 @@
                         <div type="level4">
                             <head xml:id="rs_type_place">rs[@type="place"]</head>
                             <p>Bei längeren Angaben wird nur der genaueste geografische Punkt
-                                ausgezeichnet. (Bis 2024 wurden nicht Hausnummern, sondern nur
-                                Straßen erfasst. Seither wird für jedes angesprochene Haus eine
-                                separate Identifikationsnummer vergeben.) Wenn eine geografische
+                                ausgezeichnet. Wenn eine geografische
                                 Angabe über einen Zeilenwechsel reicht, werden die Zeilen getrennt
                                 ausgezeichnet. </p>
                             <div type="example">
