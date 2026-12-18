@@ -698,4 +698,17 @@
             </sch:assert>
         </sch:rule>
     </sch:pattern>
+    <!-- Jeder Wert darf innerhalb eines @ref nur einmal vorkommen,
+         nicht erlaubt ist also ref="#pmb2121 #pmb2121" -->
+    <sch:pattern id="ref-werte-eindeutig">
+        <sch:rule context="tei:*[@ref]">
+            <sch:let name="ref-werte" value="tokenize(normalize-space(@ref), ' ')"/>
+            <sch:let name="doppelte-werte"
+                value="for $w in distinct-values($ref-werte) return $w[count($ref-werte[. = $w]) gt 1]"/>
+            <sch:assert test="empty($doppelte-werte)"> Jeder Wert darf innerhalb von @ref nur einmal
+                vorkommen. Mehrfach vorhanden: <sch:value-of
+                    select="string-join($doppelte-werte, ', ')"/>
+            </sch:assert>
+        </sch:rule>
+    </sch:pattern>
 </sch:schema>
