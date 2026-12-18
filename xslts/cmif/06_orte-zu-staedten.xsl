@@ -54,7 +54,12 @@
     <xsl:variable name="unterorte-ohne-code" as="xs:string*"
         select="('Postamt', 'Telegrafenamt', 'Postrayon', 'Ordination', 'Wohnung', 'Haltestelle',
         'Brunnen', 'Einkaufspassage', 'Denkmal', 'Synagoge', 'Ausstellungsgelände', 'Gefängnis',
-        'Konzerthaus', 'Verlag', 'Turm', 'Stadtmauer', 'Flughafen', 'Bahn', 'Kanal')"/>
+        'Konzerthaus', 'Verlag', 'Turm', 'Stadtmauer', 'Flughafen', 'Bahn', 'Kanal', 'Kaffeehaus',
+        'Gastgewerbegebäude', 'Schloss', 'Beherbergungsgebäude', 'Lokal', 'Veranstaltungsgebäude',
+        'Veranstaltungssaal', 'Bezirk', 'Konzertsaal', 'Regierungsgebäude', 'Kabarett',
+        'Vereinslokal', 'Redaktionsgebäude', 'Kino', 'Kunstgalerie', 'Bierhaus', 'Schwimmbad',
+        'Ministerium', 'Volksbildungsanstalt', 'Infrastrukturgebäude', 'Konservatorium',
+        'Sakralbau', 'Zimmer')"/>
     <!-- Ortseintrag: zuerst listplace.xml (TEI-Namensraum), sonst PMB-API (ohne Namensraum),
         daher im Folgenden immer *:-Pfade -->
     <xsl:function name="mam:eintrag" as="element()?">
@@ -79,13 +84,17 @@
         <xsl:param name="id" as="xs:string"/>
         <xsl:sequence select="normalize-space(string(mam:eintrag($id)/*:placeName[1]))"/>
     </xsl:function>
-    <!-- "Wohngebäude (K.WHS)" -> "K.WHS", "A.ADM3" -> "A.ADM3", "Postamt" -> "Postamt" -->
+    <!-- Geonames-Code aus desc[@type='entity_type_geonames'] (PMB seit Dezember 2026), z. B.
+        "S.HSE"; fehlt er, aus entity_type: "Wohngebäude (K.WHS)" -> "K.WHS" (frühere Schreibung),
+        "A.ADM3" -> "A.ADM3", "Ordination" -> "Ordination" -->
     <xsl:function name="mam:typ" as="xs:string">
         <xsl:param name="id" as="xs:string"/>
         <xsl:variable name="t"
             select="normalize-space(string(mam:eintrag($id)/*:desc[@type = 'entity_type'][1]))"/>
+        <xsl:variable name="geonames"
+            select="normalize-space(string(mam:eintrag($id)/*:desc[@type = 'entity_type_geonames'][1]))"/>
         <xsl:sequence
-            select="if (matches($t, '\([A-Z]+\.[A-Z0-9]+\)$')) then replace($t, '^.*\(([A-Z]+\.[A-Z0-9]+)\)$', '$1') else $t"
+            select="if ($geonames != '') then $geonames else if (matches($t, '\([A-Z]+\.[A-Z0-9]+\)$')) then replace($t, '^.*\(([A-Z]+\.[A-Z0-9]+)\)$', '$1') else $t"
         />
     </xsl:function>
     <!-- 'ort' (Stadt, Dorf), 'unter' (liegt in einer Ortschaft), 'sonst' (Region, Land,
@@ -109,7 +118,7 @@
             <xsl:when test="starts-with($typ, 'P.') or $typ = 'A.BSO' or matches($typ, '^A\.ADM[2-5]$')">
                 <xsl:sequence select="'ort'"/>
             </xsl:when>
-            <xsl:when test="substring($typ, 1, 2) = ('K.', 'S.', 'R.') or $typ = $unterorte-ohne-code">
+            <xsl:when test="substring($typ, 1, 2) = ('K.', 'S.', 'R.') or $typ = ('L.PRK', 'L.AMUS', 'L.PRT', 'H.CNL') or $typ = $unterorte-ohne-code">
                 <xsl:sequence select="'unter'"/>
             </xsl:when>
             <xsl:otherwise>
