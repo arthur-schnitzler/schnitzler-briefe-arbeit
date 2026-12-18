@@ -1,6 +1,10 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="../meta/schnitzler-briefe-schematron.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:id="L02332" xsi:schemaLocation="http://www.tei-c.org/ns/1.0 ../meta/schnitzler-briefe-schema.xsd" xml:base="https://id.acdh.oeaw.ac.at/schnitzler/schnitzler-briefe/editions">
+<TEI xmlns="http://www.tei-c.org/ns/1.0"
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xml:id="L02332"
+     xsi:schemaLocation="http://www.tei-c.org/ns/1.0 ../meta/schnitzler-briefe-schema.xsd"
+     xml:base="https://id.acdh.oeaw.ac.at/schnitzler/schnitzler-briefe/editions">
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -83,7 +87,7 @@
                               <extent>
                                  <measure unit="blatt" quantity="1"/>
                                  <measure unit="seite" quantity="2"/>
-                                 <measure unit="zeichenanzahl" quantity="1147"/>
+                                 <measure unit="zeichenanzahl" quantity="1144"/>
                               </extent>
                            </supportDesc>
                         </objectDesc>
@@ -141,20 +145,28 @@
             <correspAction type="sent">
                <persName ref="#pmb11740">Hofmannsthal, Hugo von</persName>
                <date when="1919-12-08" n="02">8. 12. [1919]</date>
-               <placeName ref="#pmb173">Rodaun</placeName>
+               <placeName ref="#pmb649280" evidence="internal">[heizbares Arbeitszimmer von Hofmannsthal in Rodaun, 1919]</placeName>
             </correspAction>
             <correspAction type="received">
                <persName ref="#pmb2121">Schnitzler, Arthur</persName>
                <date evidence="conjecture" notBefore="1919-12-09" notAfter="1919-12-13">[9. 12. 1919
                   – 13. 12. 1919?]</date>
-               <placeName ref="#pmb168815">Sternwartestraße 71</placeName>
+               <placeName ref="#pmb168815" evidence="conjecture">Sternwartestraße 71</placeName>
             </correspAction>
-            <correspContext><ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
+            <correspContext>
+               <ref type="belongsToCorrespondence" target="correspondence_11740">Hofmannsthal, Hugo von</ref>
                <ref subtype="previous_letter" type="withinCollection" target="L03609">Schnitzler an Salten, 2. 12. 1919</ref>
                <ref subtype="next_letter" type="withinCollection" target="L02333">Hofmannsthal an Schnitzler, 7. 1. 1920</ref>
-               <ref subtype="previous_letter" type="withinCorrespondence" source="correspondence_11740" target="L02331">Hofmannsthal an Schnitzler, 2. 11. 1919</ref>
-               <ref subtype="next_letter" type="withinCorrespondence" source="correspondence_11740" target="L02333">Hofmannsthal an Schnitzler, 7. 1. 1920</ref>
-            </correspContext></correspDesc>
+               <ref subtype="previous_letter"
+                    type="withinCorrespondence"
+                    source="correspondence_11740"
+                    target="L02331">Hofmannsthal an Schnitzler, 2. 11. 1919</ref>
+               <ref subtype="next_letter"
+                    type="withinCorrespondence"
+                    source="correspondence_11740"
+                    target="L02333">Hofmannsthal an Schnitzler, 7. 1. 1920</ref>
+            </correspContext>
+         </correspDesc>
       </profileDesc>
       <revisionDesc status="approved">
          <change who="MAM" when="2019-07-31">Angelegt aus Buchausgabe</change>
@@ -162,6 +174,7 @@
          <change who="GHS" when="2020-05-16">Durchsicht</change>
          <change who="MAM" when="2020-09-03">Durchsicht</change>
          <change when="2020-09-04" who="MAM">Index check</change>
+         <change who="MAM" when="2026-12-18">Absenderort überprüft</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -180,10 +193,13 @@
                   </date>.</dateline>
                <salute>mein lieber Arthur</salute>
             </opener>
-            <p>ich dank Ihnen ſchön für den Brief den Sie mir nach <rs ref="#pmb415" type="place">Auſſee</rs> geſchrieben haben.<space unit="chars" quantity="3"/>Ich bin nun
+            <p>ich dank Ihnen ſchön für den <anchor type="commentary" xml:id="K_L02332-1"/>Brief den Sie mir nach <rs ref="#pmb415" type="place">Auſſee</rs>
+               <note type="commentary" corresp="K_L02332-1">Dieser ist vermutlich nicht überliefert. Da <rs type="person" ref="#pmb11740">Hofmannsthal</rs>
+               am <ref type="schnitzler-briefe" subtype="date-only" target="L02331"/> auf den Brief vom <ref type="schnitzler-briefe" subtype="date-only" target="L02327"/> geantwortet hat,
+           dürfte er hier auf ein weiteres Schreiben antworten.</note> geſchrieben haben.<space unit="chars" quantity="3"/>Ich bin nun
                zurück und wünſche mir, wie herzlich, Sie zu ſehen.<space unit="chars" quantity="3"/>Aber ich bin ſelten in der Stadt – <rs ref="#pmb2292" type="person">Gerty</rs> und
                die <rs type="person" ref="#pmb3220 #pmb3241 #pmb3244" subtype="implied">Kinder</rs>
-               weit öfter, ich aber hab mir hier ein ganz kleines Zimmer bei <rs ref="#pmb173" type="place">Rodaun</rs>er <rs type="person" subtype="implied" ref="#pmb43945">Leuten</rs> gemiethet das ſich mit Holz erträglich heizen läſst und ſo bleib ich
+             weit öfter, ich aber hab mir hier ein ganz kleines <rs type="place" ref="#pmb649280">Zimmer</rs> bei <rs ref="#pmb173" type="place">Rodaun</rs>er <rs type="person" subtype="implied" ref="#pmb43945">Leuten</rs> gemiethet das ſich mit Holz erträglich heizen läſst und ſo bleib ich
                ſo viel als möglich heraußen, eine leidliche Productivität im Fluſs zu halten, denn
                ich kenne mich vor angefangenen Dingen, Plänen u. <hi rend="latintype">Scenarien</hi>
                wirklich <pb facs="MS-SCHNITZLER-B-00043-B-00003-000-00182"/>nicht aus und muſs
@@ -194,7 +210,9 @@
                (Von Ihrem <rs type="work" ref="#pmb30819" subtype="implied">
                   <hi rend="latintype">Casanova</hi>ſtück</rs> höre ich übrigens daſs es beſonders
                reizend fröhlich u. erfreuend iſt, und daſs es bald geſpielt wird, melde mich alſo
-               hiemit für die <anchor type="commentary" xml:id="K_L02332-1"/>Première<note type="commentary" corresp="K_L02332-1">
+               hiemit für die <anchor type="commentary" xml:id="K_L02332-2"/>
+               <rs type="event" subtype="implied" ref="#pmb35424">Première</rs>
+               <note type="commentary" corresp="K_L02332-2">
                   <ref target="1920-03-26" subtype="See" type="schnitzler-tagebuch"/>.
                </note>.)</p>
             <p>Wie ſehe ich Sie aber mit alledem? Welche Stunde, mit <rs ref="#pmb2173" type="person">Olga</rs> in die Stadt zu uns zu ko<c rendition="#gemination-m"/>en
@@ -207,140 +225,289 @@
             </p>
          </div>
       </body>
-      <back><listPerson><person xml:id="pmb11740"><persName>
-      <forename>Hugo von</forename>
-      <surname>Hofmannsthal</surname>
-  </persName><birth>
-    <date when="1874-02-01">1874-02-01</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1929-07-15">1929-07-15</date>
-      <settlement ref="pmb173">
-        <placeName type="pref">Rodaun</placeName>
-        <location><geo>48,132793312328 16,256152195922</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb2121"><persName><surname>Schnitzler</surname><forename>Arthur</forename></persName><birth><date when="1862-05-15">15. 5. 1862</date><settlement ref="pmb50"><placeName type="pref">Wien</placeName><location><geo>48,208333 16,373056</geo></location></settlement></birth><death><date when="1931-10-21">21. 10. 1931</date><settlement ref="pmb50"><placeName type="pref">Wien</placeName><location><geo>48,208333 16,373056</geo></location></settlement></death><sex value="male"/><occupation ref="pmb90">Schriftsteller/Schriftstellerin</occupation><occupation ref="pmb97">Mediziner/Medizinerin</occupation><idno type="gnd">https://d-nb.info/gnd/118609807/</idno></person><person xml:id="pmb2173"><persName>
-      <forename>Olga</forename>
-      <surname>Schnitzler</surname>
-  </persName><birth>
-    <date when="1882-01-17">1882-01-17</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1970-01-13">1970-01-13</date>
-      <settlement ref="pmb885">
-        <placeName type="pref">Lugano</placeName>
-        <location><geo>46,01008 8,96004</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb22728"><persName>
-      <forename>Frieda</forename>
-      <surname>Pollak</surname>
-  </persName><birth>
-    <date when="1881-12-08">1881-12-08</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1937-07-13">1937-07-13</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb2292"><persName>
-      <forename>Gertrude von</forename>
-      <surname>Hofmannsthal</surname>
-  </persName><birth>
-    <date when="1880-03-16">1880-03-16</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-      <settlement ref="pmb207076">
-        <placeName type="pref">Strauchgasse 1</placeName>
-        <location><geo>48,210922 16,366201</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1959-11-09">1959-11-09</date>
-      <settlement ref="pmb46885">
-        <placeName type="pref">Paddington</placeName>
-        <location><geo>51,51558 -0,1763</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb3220" ana="implied"><persName>
-      <forename>Christiane</forename>
-      <surname>Zimmer</surname>
-  </persName><birth>
-    <date when="1902-05-14">1902-05-14</date>
-      <settlement ref="pmb173">
-        <placeName type="pref">Rodaun</placeName>
-        <location><geo>48,132793312328 16,256152195922</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1987-01-05">1987-01-05</date>
-      <settlement ref="pmb44053">
-        <placeName type="pref">New York City</placeName>
-        <location><geo>40,71427 -74,00597</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb3241" ana="implied"><persName>
-      <forename>Raimund von</forename>
-      <surname>Hofmannsthal</surname>
-  </persName><birth>
-    <date when="1906-05-26">1906-05-26</date>
-      <settlement ref="pmb173">
-        <placeName type="pref">Rodaun</placeName>
-        <location><geo>48,132793312328 16,256152195922</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1974-03-20">1974-03-20</date>
-      <settlement ref="pmb224">
-        <placeName type="pref">London</placeName>
-        <location><geo>51,50853 -0,12574</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb3244" ana="implied"><persName>
-      <forename>Franz von</forename>
-      <surname>Hofmannsthal</surname>
-  </persName><birth>
-    <date when="1903-10-20">1903-10-20</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </birth><death>
-    <date when="1929-07-13">1929-07-13</date>
-      <settlement ref="pmb50">
-        <placeName type="pref">Wien</placeName>
-        <location><geo>48,208333 16,373056</geo></location>
-      </settlement>
-  </death></person><person xml:id="pmb43945" ana="implied"><persName>
-      <surname>?? [Vermieter von Hugo von Hofmannsthal]</surname>
-  </persName></person></listPerson><listBibl><bibl xml:id="pmb30819" ana="implied"><title type="main">Die Schwestern oder Casanova in Spa. Lustspiel in Versen</title><title type="werk_bibliografische-angabe">Deutsche Rundschau, Jg. 46, H. 1, Oktober 1919</title><title type="werk_arbeitstitel">Eifersucht</title><title type="werk_arbeitstitel">Die Wiederkehr</title><title type="werk_arbeitstitel">Spion</title><title type="werk_link">https://www.schnitzler-edition.net/genetisch</title><title type="legacy-name-merge">Die Schwestern</title><author role="hat-geschaffen" ref="pmb2121">Schnitzler, Arthur</author></bibl></listBibl><listPlace><place xml:id="pmb173"><placeName>Rodaun</placeName><placeName type="legacy-name-merge">Rodaun bei Wien</placeName><placeName type="legacy-name-merge">Rodaun</placeName><placeName type="legacy-name-merge">Rodaun</placeName><location type="coords">
-  <geo>48,132793312328 16,256152195922</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb41240">Österreich</placeName>
-  <geo>47,33333 13,33333</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb73">XXIII., Liesing</placeName>
-  <geo>48,13333 16,3</geo>
-</location></place><place xml:id="pmb415"><placeName>Bad Aussee</placeName><placeName type="ort_fruherer-name">Markt Aussee</placeName><placeName type="legacy-name-merge">Bad Aussee</placeName><placeName type="legacy-name-merge">Markt Aussee</placeName><placeName type="legacy-name-merge">Aussee</placeName><location type="coords">
-  <geo>47,60998 13,78243</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb17">Steiermark</placeName>
-  <geo>47,38 15,7925</geo>
-</location></place><place xml:id="pmb168815" ana="correspPlace"><placeName>Sternwartestraße 71</placeName><location type="coords">
-  <geo>48,23188 16,33716</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb68">XVIII., Währing</placeName>
-  <geo>48,23333 16,31667</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb533">Währinger Cottage</placeName>
-  <geo>48,233056 16,341944</geo>
-</location><location type="located_in_place">
-  <placeName ref="pmb150">Sternwartestraße</placeName>
-  <geo>48,23099349198 16,340117830625</geo>
-</location></place></listPlace></back></text>
+      <back>
+         <listPerson>
+            <person xml:id="pmb11740">
+               <persName>
+                  <forename>Hugo von</forename>
+                  <surname>Hofmannsthal</surname>
+               </persName>
+               <birth>
+                  <date when="1874-02-01">1874-02-01</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1929-07-15">1929-07-15</date>
+                  <settlement ref="pmb173">
+                     <placeName type="pref">Rodaun</placeName>
+                     <location>
+                        <geo>48,132793312328 16,256152195922</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb22728">
+               <persName>
+                  <forename>Frieda</forename>
+                  <surname>Pollak</surname>
+               </persName>
+               <birth>
+                  <date when="1881-12-08">1881-12-08</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1937-07-13">1937-07-13</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb2121">
+               <persName>
+                  <surname>Schnitzler</surname>
+                  <forename>Arthur</forename>
+               </persName>
+               <birth>
+                  <date when="1862-05-15">15. 5. 1862</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1931-10-21">21. 10. 1931</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb2292">
+               <persName>
+                  <forename>Gertrude von</forename>
+                  <surname>Hofmannsthal</surname>
+               </persName>
+               <birth>
+                  <date when="1880-03-16">1880-03-16</date>
+                  <settlement ref="pmb207076">
+                     <placeName type="pref">Strauchgasse 1</placeName>
+                     <location>
+                        <geo>48,210922 16,366201</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1959-11-09">1959-11-09</date>
+                  <settlement ref="pmb46885">
+                     <placeName type="pref">Paddington</placeName>
+                     <location>
+                        <geo>51,51558 -0,1763</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb2173">
+               <persName>
+                  <forename>Olga</forename>
+                  <surname>Schnitzler</surname>
+               </persName>
+               <birth>
+                  <date when="1882-01-17">1882-01-17</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1970-01-13">1970-01-13</date>
+                  <settlement ref="pmb885">
+                     <placeName type="pref">Lugano</placeName>
+                     <location>
+                        <geo>46,01008 8,96004</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb3220" ana="implied">
+               <persName>
+                  <forename>Christiane</forename>
+                  <surname>Zimmer</surname>
+               </persName>
+               <birth>
+                  <date when="1902-05-14">1902-05-14</date>
+                  <settlement ref="pmb173">
+                     <placeName type="pref">Rodaun</placeName>
+                     <location>
+                        <geo>48,132793312328 16,256152195922</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1987-01-05">1987-01-05</date>
+                  <settlement ref="pmb44053">
+                     <placeName type="pref">New York City</placeName>
+                     <location>
+                        <geo>40,71427 -74,00597</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb3241" ana="implied">
+               <persName>
+                  <forename>Raimund von</forename>
+                  <surname>Hofmannsthal</surname>
+               </persName>
+               <birth>
+                  <date when="1906-05-26">1906-05-26</date>
+                  <settlement ref="pmb173">
+                     <placeName type="pref">Rodaun</placeName>
+                     <location>
+                        <geo>48,132793312328 16,256152195922</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1974-03-20">1974-03-20</date>
+                  <settlement ref="pmb224">
+                     <placeName type="pref">London</placeName>
+                     <location>
+                        <geo>51,50853 -0,12574</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb3244" ana="implied">
+               <persName>
+                  <forename>Franz von</forename>
+                  <surname>Hofmannsthal</surname>
+               </persName>
+               <birth>
+                  <date when="1903-10-20">1903-10-20</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </birth>
+               <death>
+                  <date when="1929-07-13">1929-07-13</date>
+                  <settlement ref="pmb50">
+                     <placeName type="pref">Wien</placeName>
+                     <location>
+                        <geo>48,208333 16,373056</geo>
+                     </location>
+                  </settlement>
+               </death>
+            </person>
+            <person xml:id="pmb43945" ana="implied">
+               <persName>
+                  <surname>?? [Vermieter von Hugo von Hofmannsthal]</surname>
+               </persName>
+            </person>
+         </listPerson>
+         <listBibl>
+            <bibl xml:id="pmb30819" ana="implied">
+               <title>Die Schwestern oder Casanova in Spa. Lustspiel in Versen</title>
+               <title type="werk_bibliografische-angabe">Deutsche Rundschau, Jg. 46, H. 1, Oktober 1919</title>
+               <title type="werk_arbeitstitel">Eifersucht</title>
+               <title type="werk_arbeitstitel">Die Wiederkehr</title>
+               <title type="werk_arbeitstitel">Spion</title>
+               <title type="werk_link">https://www.schnitzler-edition.net/genetisch</title>
+               <title type="legacy-name-merge">Die Schwestern</title>
+               <author ref="pmb2121" role="hat-geschaffen">Schnitzler, Arthur</author>
+            </bibl>
+         </listBibl>
+         <listPlace>
+            <place xml:id="pmb173">
+               <placeName>Rodaun</placeName>
+               <placeName type="legacy-name-merge">Rodaun bei Wien</placeName>
+               <location type="coords">
+                  <geo>48,132793312328 16,256152195922</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb41240">Österreich</placeName>
+                  <geo>47,33333 13,33333</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb73">XXIII., Liesing</placeName>
+                  <geo>48,13333 16,3</geo>
+               </location>
+            </place>
+            <place xml:id="pmb415">
+               <placeName>Bad Aussee</placeName>
+               <placeName type="ort_fruherer-name">Markt Aussee</placeName>
+               <placeName type="legacy-name-merge">Aussee</placeName>
+               <location type="coords">
+                  <geo>47,60998 13,78243</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb17">Steiermark</placeName>
+                  <geo>47,38 15,7925</geo>
+               </location>
+            </place>
+            <place xml:id="pmb649280">
+               <placeName>[heizbares Arbeitszimmer von Hofmannsthal in Rodaun, 1919]</placeName>
+               <location type="located_in_place">
+                  <placeName ref="pmb73">XXIII., Liesing</placeName>
+                  <geo>48,13333 16,3</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb173">Rodaun</placeName>
+                  <geo>48,132793312328 16,256152195922</geo>
+               </location>
+            </place>
+            <place xml:id="pmb168815" ana="correspPlace">
+               <placeName>Sternwartestraße 71</placeName>
+               <location type="coords">
+                  <geo>48,23188 16,33716</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb68">XVIII., Währing</placeName>
+                  <geo>48,23333 16,31667</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb533">Währinger Cottage</placeName>
+                  <geo>48,233056 16,341944</geo>
+               </location>
+               <location type="located_in_place">
+                  <placeName ref="pmb150">Sternwartestraße</placeName>
+                  <geo>48,23099349198 16,340117830625</geo>
+               </location>
+            </place>
+         </listPlace>
+         <listEvent>
+            <event xml:id="pmb35424" ana="implied">
+               <eventName n="Theateruraufführung">Uraufführung von Die Schwestern oder Casanova in Spa, 26.3.1920</eventName>
+               <listPlace>
+                  <place>
+                     <placeName role="veranstaltet in" ref="pmb14">Burgtheater</placeName>
+                     <location>
+                        <geo>48,210333 16,361139</geo>
+                     </location>
+                  </place>
+               </listPlace>
+            </event>
+         </listEvent>
+      </back>
+   </text>
 </TEI>
