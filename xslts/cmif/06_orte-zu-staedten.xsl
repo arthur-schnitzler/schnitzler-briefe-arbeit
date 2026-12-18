@@ -24,8 +24,9 @@
            in der PMB als Verwaltungseinheit oder Land typisiert sind (Wien, Prag, Moskau,
            Istanbul, Singapur, Gibraltar).
         2. Ersetzt werden nur präzise Örtlichkeiten: Gebäude, Adressen, Straßen, Post- und
-           Telegrafenämter, Bezirke und Ortsteile (K.*, S.*, R.*, P.PPLX, A.BSOX, A.BZK,
-           A.VOO, Postamt …) sowie Orte ohne Typangabe. Von ihnen aus wird Ebene für Ebene
+           Telegrafenämter, Bezirke und Ortsteile (S.*, R.*, P.PPLX, Typen ohne
+           Geonames-Code wie Kaffeehaus, Schloss, Bezirk; in der früheren Schreibung auch
+           K.*, A.BSOX, A.BZK, A.VOO) sowie Orte ohne Typangabe. Von ihnen aus wird Ebene für Ebene
            aufgestiegen, bis eine Ortschaft gefunden ist; weiter geklettert wird nur über
            solche Unterorte, nicht über Regionen, Länder oder Naturräume. Bei mehreren
            Ortschaften auf derselben Ebene gewinnt die genaueste (die nicht selbst eine der
@@ -59,7 +60,11 @@
         'Veranstaltungssaal', 'Bezirk', 'Konzertsaal', 'Regierungsgebäude', 'Kabarett',
         'Vereinslokal', 'Redaktionsgebäude', 'Kino', 'Kunstgalerie', 'Bierhaus', 'Schwimmbad',
         'Ministerium', 'Volksbildungsanstalt', 'Infrastrukturgebäude', 'Konservatorium',
-        'Sakralbau', 'Zimmer')"/>
+        'Sakralbau', 'Zimmer', 'Saal', 'Stiege', 'Atelier', 'Fotoatelier', 'Werkstatt',
+        'Buchhandlung', 'Kaufhaus', 'Konditorei', 'Fleischerei', 'Reisebüro', 'Auktionshaus',
+        'Konzertdirektion', 'Dienstleistungsunternehmen', 'Filmgesellschaft', 'Filmstudio',
+        'Ausbildungsstätte', 'Kunsthochschule', 'Vergnügungseinrichtung', 'Bordell', 'Aquarium',
+        'Planetarium', 'Botanischer Garten', 'Tennisplatz')"/>
     <!-- Ortseintrag: zuerst listplace.xml (TEI-Namensraum), sonst PMB-API (ohne Namensraum),
         daher im Folgenden immer *:-Pfade -->
     <xsl:function name="mam:eintrag" as="element()?">

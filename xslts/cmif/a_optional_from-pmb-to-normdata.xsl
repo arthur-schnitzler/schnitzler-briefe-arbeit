@@ -19,28 +19,34 @@
         correspSearch Dubletten für dieselbe Stadt. Straßen sind ebenfalls
         keine eigenständigen Orte in diesem Sinn. Nur "besondere Orte" wie
         Gebäude, Schlösser, Seen etc. dürfen ihre eigene Kennung behalten.
-        entity_type in listplace.xml kodiert das als "Klasse.Code"
-        (z. B. "A.ADM3", "P.PPL", teils mit deutschem Label davor,
-        z. B. "Besiedelter Ort (A.BSO)"). "A.BSO"/"A.BSOX" (Besiedelter
-        Ort/Teil eines besiedelten Ortes) zählen dabei wie eine Stadt, nicht
-        wie eine Verwaltungseinheit. Nur untergeordnete Verwaltungsgrenzen
-        (ADM1-4: Bundesland bis Ortsteil) und Straßen (K.STR) gelten als
+        desc[@type='entity_type_geonames'] in listplace.xml enthält das als
+        "Klasse.Code" (z. B. "A.ADM3", "P.PPL", "R.ST"). Bis Dezember 2026
+        stand der Code in entity_type, teils mit deutschem Label davor
+        (z. B. "Besiedelter Ort (A.BSO)", "Straße (K.STR)"); diese
+        Schreibung wird weiterhin verstanden. "A.BSO"/"A.BSOX" (jetzt
+        "P.PPL"/"P.PPLX") zählen dabei wie eine Stadt, nicht wie eine
+        Verwaltungseinheit. Nur untergeordnete Verwaltungsgrenzen (ADM1-4:
+        Bundesland bis Ortsteil) und Straßen (R.ST, früher K.STR) gelten als
         "muss aufsteigen" – ein Staat (PCLI) ist, wenn er direkt referenziert
         wird, selbst schon das gewünschte Ziel (es gibt darüber keine
         "Stadt", zu der man sinnvoll aufsteigen könnte).
     -->
     <xsl:function name="mam:ist-verwaltungseinheit-oder-strasse" as="xs:boolean">
         <xsl:param name="eintrag" as="node()?"/>
-        <xsl:sequence select="matches(mam:orts-code($eintrag), '^A\.ADM\d+$') or mam:orts-code($eintrag) = 'K.STR'"/>
+        <xsl:sequence select="matches(mam:orts-code($eintrag), '^A\.ADM\d+$') or mam:orts-code($eintrag) = ('R.ST', 'K.STR')"/>
     </xsl:function>
 
-    <!-- Extrahiert aus entity_type den "Klasse.Code"-Teil, auch wenn ein deutsches Label davorsteht -->
+    <!-- Geonames-Code aus entity_type_geonames; fehlt er, der "Klasse.Code"-Teil aus entity_type
+        (frühere Schreibung, auch mit deutschem Label davor) -->
     <xsl:function name="mam:orts-code" as="xs:string">
         <xsl:param name="eintrag" as="node()?"/>
+        <xsl:variable name="geonames"
+            select="normalize-space(string($eintrag/tei:desc[@type = 'entity_type_geonames'][1]))"/>
         <xsl:variable name="typtext" select="string($eintrag/tei:desc[@type = 'entity_type'][1])"/>
         <xsl:sequence
             select="
-                if (matches($typtext, '\([A-Z]+\.[A-Z0-9]+\)$'))
+                if ($geonames != '') then $geonames
+                else if (matches($typtext, '\([A-Z]+\.[A-Z0-9]+\)$'))
                 then replace($typtext, '.*\(([A-Z]+\.[A-Z0-9]+)\)$', '$1')
                 else $typtext"/>
     </xsl:function>
@@ -80,7 +86,7 @@
             <xsl:when test="$code = 'A.PCLI'">
                 <xsl:sequence select="6"/>
             </xsl:when>
-            <xsl:when test="$code = 'K.STR'">
+            <xsl:when test="$code = ('R.ST', 'K.STR')">
                 <xsl:sequence select="3"/>
             </xsl:when>
             <xsl:otherwise>
