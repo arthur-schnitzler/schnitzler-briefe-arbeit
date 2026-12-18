@@ -27,6 +27,10 @@
             </xsl:for-each>
         </xsl:attribute>
     </xsl:template>
+    <!-- Verweise auf Briefe der Edition (z. B. #L01961) sind keine PMB-Nummern und bleiben unverändert -->
+    <xsl:template match="tei:rs[@type='letter']/@ref">
+        <xsl:copy/>
+    </xsl:template>
     <xsl:template match="@scribe">
         <xsl:attribute name="scribe">
             <xsl:choose>
